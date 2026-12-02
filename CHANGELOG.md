@@ -1,0 +1,16 @@
+# Changelog
+
+## v1.1
+
+- Deck builder: a new **Not owned** tab shows the cards packs can still give you (the ones CARD COLLECTION lists as missing), so you can see what's out there while you build. They show darkened and can't be added until you get them.
+- Adventure maps: you never meet the same opponent twice on one route. Two lanes of a row may show the same duelist, but you only ever pass one of them.
+- Grand Championship: its elites (Blue-Eyes Chaos MAX Dragon and Galatea) no longer turn up as regular fights too.
+
+## v1.0
+
+- Every roguelite screen is rebuilt: the hero, relics, run map, shop, rewards, packs, run deck, card collection and end-of-run summary.
+- A new Rogue Deck builder, and you pick your deck right on the adventure screen.
+- Modern and Classic: switch at the top of the adventure screen. A Classic deck uses cards released up to 2008 (plus the Egyptian Gods and the Orichalcos cards) and no Synchro, Xyz, Pendulum or Link monsters, so Fusion is the only Extra Deck. Save a deck as Classic in the deck builder. Classic opponents and card rewards follow the same rule.
+- Three new Classic adventures: Duel Academy, Waking the Dragons and Hall of Fame, with over twenty new opponents.
+- Two Classic starter decks: Dark Magician Classic and Blue-Eyes Classic.
+- Adventures are sorted by difficulty. Dragons, Spellcasters, Machines & Cyberse and Fiends & the Dark now unlock after Tier 1.
