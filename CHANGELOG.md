@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2
+
+- Hall of Fame: the Gravekeepers duel never started (the opponent didn't join, so there was no rock-paper-scissors). It starts now, including in a run you already have going.
+
 ## v1.1
 
 - Deck builder: a new **Not owned** tab shows the cards packs can still give you (the ones CARD COLLECTION lists as missing), so you can see what's out there while you build. They show darkened and can't be added until you get them.
