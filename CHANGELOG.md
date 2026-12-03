@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.4
+
+- Partner engines: there are now 286 partners in Modern runs and 62 in Classic runs (there were 11 in all before). Every engine offer shows three partners: one suits your deck (marked **SUITS YOUR DECK**) and the other two are random.
+- Partners are no longer tied to your starter deck, and partner packs are gone from the shop. Their cards are still in the archetype packs, and packs you already unlocked carry over.
+
 ## v1.3
 
 - Classic runs: a partner engine offer now shows only the cards it actually adds in Classic. The Red-Eyes engine showed Red-Eyes Flare Metal Dragon (an Xyz), which never reached your deck. The Chaos, Red-Eyes, Kuriboh, Toon and Cyber Dragon engines also get Classic descriptions.
