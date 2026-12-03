@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3
+
+- Classic runs: a partner engine offer now shows only the cards it actually adds in Classic. The Red-Eyes engine showed Red-Eyes Flare Metal Dragon (an Xyz), which never reached your deck. The Chaos, Red-Eyes, Kuriboh, Toon and Cyber Dragon engines also get Classic descriptions.
+
 ## v1.2
 
 - Hall of Fame: the Gravekeepers duel never started (the opponent didn't join, so there was no rock-paper-scissors). It starts now, including in a run you already have going.
