@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.5
+
+- Card collection: a new **In card text** toggle beside the search. When it's on, the search also finds every card whose effect mentions what you typed, so searching "Winged Dragon of Ra" shows the Ra cards and every card that supports them.
+
 ## v1.4
 
 - Partner engines: there are now 286 partners in Modern runs and 62 in Classic runs (there were 11 in all before). Every engine offer shows three partners: one suits your deck (marked **SUITS YOUR DECK**) and the other two are random.
