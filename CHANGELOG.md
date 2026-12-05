@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.6
+
+- Defense mana can no longer be spent on your own turn. On your turn you can only use Action mana; Defense mana is kept for responding during your opponent's turn. Opponents follow the same rule.
+- The mana tray dims the Defense row on your own turn, and the cost shown on activations always matches the mana that will be spent.
+
 ## v1.5
 
 - Card collection: a new **In card text** toggle beside the search. When it's on, the search also finds every card whose effect mentions what you typed, so searching "Winged Dragon of Ra" shows the Ra cards and every card that supports them.
