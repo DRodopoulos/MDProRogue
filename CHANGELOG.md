@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.7
+
+- No two relics in an archetype's relic tree do the same thing any more. When one of an archetype's own relics already covers what a standard relic does (Banner, Edge, Bond, Surge, Ward, Crest or the Summon style relic), the standard relic does something new. For example, a Banner might deal 300 damage whenever one of the archetype's monsters destroys a monster by battle, or a Bond might give you 500 LP whenever one goes to the GY.
+- Synchro archetypes no longer get two "Action mana on Summon" relics, and Pendulum archetypes no longer get two "LP on Summon" relics.
+- Seven archetype relics that overlapped a sibling now have new effects: Crystal Conclave, Ancient Deity's Blaze, Lightflare's Hand, Ballista's Barrage, Winter Bell's Toll, Gate of the Guardians and Zexal Arms.
+- Relics you have already unlocked stay unlocked. A few of them now have their new effect.
+
 ## v1.6
 
 - Defense mana can no longer be spent on your own turn. On your turn you can only use Action mana; Defense mana is kept for responding during your opponent's turn. Opponents follow the same rule.
