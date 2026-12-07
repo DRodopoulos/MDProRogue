@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.8
+
+- 19 new cards: the Winter Raven cards (Anu, Mart, Zaltys and Aitvaras, Knights of the Winter Raven; Diabellze, Heiress of the Winter Raven's Forest; Purifire and Sinful Spoils of the Winter Raven's Forest; Splendor and Illusion of the Winter Raven Witch; Deep Forest of the Winter Raven) and the Sun God cards (The Immortal Sun God, Sun God Domination, The Sun God Leading Down into Darkness, Makyura, Gil Garth, Viser Des Shock, Helpoemer, Lava Golem and Egyptian God Slime of the Sun God). They come with their artwork.
+- Winter Raven and Sun God are archetypes: they have their own packs and relic trees.
+- New: the Egyptian Gods relic tree. Obelisk, Slifer, Ra and the cards that support them now count as one group, with its own pack and relic tree. Besides the usual seven relics, each God has two of its own: Soul Energy MAX!!! and The Breaking Ruin God for Obelisk, Thunderforce Attack and The Revived Sky God for Slifer, Sun God Domination (win LP back when your Gods destroy monsters) and Immortal Phoenix for Ra. The tree opens after a run whose deck is mainly Egyptian Gods.
+- New cards in an existing archetype (for example Diabellze in Diabell) now come in that archetype's newest pack instead of its first one.
+- Fixed card pictures that sometimes stayed blank in the card collection.
+
 ## v1.7
 
 - No two relics in an archetype's relic tree do the same thing any more. When one of an archetype's own relics already covers what a standard relic does (Banner, Edge, Bond, Surge, Ward, Crest or the Summon style relic), the standard relic does something new. For example, a Banner might deal 300 damage whenever one of the archetype's monsters destroys a monster by battle, or a Bond might give you 500 LP whenever one goes to the GY.
