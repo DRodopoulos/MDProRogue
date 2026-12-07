@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.9
+
+- The game now uses MyCard's card data of 7 December 2026. When the main menu asks, download the new card data: it brings the new cards, their scripts and their artwork.
+- Reinzwurm is a new archetype with its own pack and relic tree. New Cubic, Rikka, Ghostrick, Marincess, Salamangreat, Ars Magna, Amazoness and Harpie Lady cards join their archetypes' newest packs, and the Bunnillin cards come in the general packs.
+- The Winged Dragon of Ra, Sun God of Darkness counts as an Egyptian God: it comes in the Egyptian Gods pack and its relics work with it.
+- The Winter Raven and Sun God cards added in 1.8 now use the official scripts.
+- Fixed Tri-Brigade Rendezvous's script, which could fail when an effect checked its targets again.
+
 ## v1.8
 
 - 19 new cards: the Winter Raven cards (Anu, Mart, Zaltys and Aitvaras, Knights of the Winter Raven; Diabellze, Heiress of the Winter Raven's Forest; Purifire and Sinful Spoils of the Winter Raven's Forest; Splendor and Illusion of the Winter Raven Witch; Deep Forest of the Winter Raven) and the Sun God cards (The Immortal Sun God, Sun God Domination, The Sun God Leading Down into Darkness, Makyura, Gil Garth, Viser Des Shock, Helpoemer, Lava Golem and Egyptian God Slime of the Sun God). They come with their artwork.
