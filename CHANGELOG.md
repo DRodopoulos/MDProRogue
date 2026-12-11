@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.10
+
+- Fixed Mirrorjade the Iceblade Dragon: when it left the field and using its effect took your last mana, your opponent's monsters were not destroyed in the End Phase. Now they are.
+- The same bug could stop other monsters' passive and delayed effects while their player had no mana left, for you and for your opponents. These effects never cost mana, and now they always work. Activating a monster's optional effect still costs 1 mana.
+
 ## v1.9
 
 - The game now uses MyCard's card data of 7 December 2026. When the main menu asks, download the new card data: it brings the new cards, their scripts and their artwork.
